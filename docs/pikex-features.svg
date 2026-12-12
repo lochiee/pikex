@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="620" viewBox="0 0 1140 620" role="img" aria-label="Pikex 特性">
+<title>Pikex 特性</title>
+<desc>三大特性模块为 PikPak 直连、海报墙与刮削、Plex 风格界面。资源库管理和设置服务这些模块。</desc>
+<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#203047}.title{font-size:34px;font-weight:700}.sub{font-size:15px;fill:#50627a}.heading{font-size:22px;font-weight:700}.label{font-size:16px;font-weight:700}.detail{font-size:14px;fill:#50627a}</style>
+<rect width="1140" height="620" fill="#f8fafc"/>
+<text x="40" y="55" class="title">Pikex 特性</text>
+<text x="40" y="85" class="sub">从网盘直连播放，到自动整理媒体库，再到按海报浏览</text>
+<rect x="40" y="112" width="344" height="339" rx="16" fill="#eaf3ff" stroke="#cbd5e1"/>
+<text x="61" y="150" class="heading">PikPak 直连</text>
+<rect x="60" y="169" width="304" height="71" rx="9" fill="#fff" stroke="#d8e2ec"/>
+<text x="74" y="196" class="label">账号与会话</text>
+<text x="74" y="220" class="detail">密码或 Google 授权，恢复会话</text>
+<rect x="60" y="255" width="304" height="71" rx="9" fill="#fff" stroke="#d8e2ec"/>
+<text x="74" y="282" class="label">网盘与播放</text>
+<text x="74" y="306" class="detail">浏览目录、直接播放、续播</text>
+<rect x="60" y="341" width="304" height="71" rx="9" fill="#fff" stroke="#d8e2ec"/>
+<text x="74" y="368" class="label">播放控制</text>
+<text x="74" y="392" class="detail">画质、字幕、音轨、倍速、小窗</text>
+<rect x="398" y="112" width="344" height="339" rx="16" fill="#e9f7f0" stroke="#cbd5e1"/>
+<text x="419" y="150" class="heading">海报墙与刮削</text>
+<rect x="418" y="169" width="304" height="71" rx="9" fill="#fff" stroke="#d8e2ec"/>
+<text x="432" y="196" class="label">扫描与识别</text>
+<text x="432" y="220" class="detail">递归扫描，区分电影、剧集与动漫</text>
+<rect x="418" y="255" width="304" height="71" rx="9" fill="#fff" stroke="#d8e2ec"/>
+<text x="432" y="282" class="label">元数据与海报</text>
+<text x="432" y="306" class="detail">TMDB、JAV 数据源，季与分集信息</text>
+<rect x="418" y="341" width="304" height="71" rx="9" fill="#fff" stroke="#d8e2ec"/>
+<text x="432" y="368" class="label">手动修正</text>
+<text x="432" y="392" class="detail">匹配作品或季，替换海报</text>
+<rect x="756" y="112" width="344" height="339" rx="16" fill="#fdf1e6" stroke="#cbd5e1"/>
+<text x="777" y="150" class="heading">Plex 风格界面</text>
+<rect x="776" y="169" width="304" height="71" rx="9" fill="#fff" stroke="#d8e2ec"/>
+<text x="790" y="196" class="label">浏览与发现</text>
+<text x="790" y="220" class="detail">海报墙、分类、搜索和排序</text>
+<rect x="776" y="255" width="304" height="71" rx="9" fill="#fff" stroke="#d8e2ec"/>
+<text x="790" y="282" class="label">继续观看</text>
+<text x="790" y="306" class="detail">最近观看、最近入库、详情页</text>
+<rect x="776" y="341" width="304" height="71" rx="9" fill="#fff" stroke="#d8e2ec"/>
+<text x="790" y="368" class="label">界面设置</text>
+<text x="790" y="392" class="detail">强调色、海报尺寸、电影合集显示</text>
+<text x="40" y="490" class="heading">管理与配置</text>
+<rect x="40" y="509" width="522" height="78" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="57" y="538" class="label">资源库管理</text>
+<text x="57" y="561" class="detail">网盘目录、扫描来源、导航分类、重扫与重新刮削</text>
+<rect x="578" y="509" width="522" height="78" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="595" y="538" class="label">设置</text>
+<text x="595" y="561" class="detail">数据源与连接、网络代理、播放缓存和硬件解码</text>
+</svg>

@@ -1,0 +1,8 @@
+.gradle/
+.temp/
+.tool/
+build/
+dist/
+*.iml
+AGENTS_TODO.md
+常用指令.md
