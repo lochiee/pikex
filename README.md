@@ -10,7 +10,8 @@
 
 <p align="center">
   <a href="../../releases/latest">下载最新版本</a> ·
-  <a href="#许可与致谢">许可与致谢</a>
+  <a href="#许可与致谢">许可与致谢</a> ·
+  <a href="README.en.md">English</a>
 </p>
 
 ## 特性
